@@ -1,1 +1,1 @@
-Welcome to the SandBox wiki!
+코딩하면서 궁금한점이 있으면 개인적으로 정리하는 공간입니다.
