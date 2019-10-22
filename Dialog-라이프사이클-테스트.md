@@ -4,6 +4,9 @@
 결과
 * Dialog가 나타나고 사라질 때 Activity 혹은 Fragment의 라이프사이클은 전혀 상관이 없다.
 
-<img src="images/show_alert_dialog.png" /> <br/>
-<img src="images/show_fullscreen_fragment_dialog.png" /> <br/>
-<img src="images/show_fullscreen_alert_dialog.png" /> <br/>
+* Normal Dialog in Activity
+<img src="https://github.com/gyooha/SandBox/blob/master/images/show_alert_dialog.png" /> <br/>
+* FullScreen Dialog in Activity
+<img src="https://github.com/gyooha/SandBox/blob/master/images/show_fullscreen_alert_dialog.png" /> <br/>
+* FullScreen Dialog in Fragment
+<img src="https://github.com/gyooha/SandBox/blob/master/images/show_fullscreen_fragment_dialog.png" /> <br/>
